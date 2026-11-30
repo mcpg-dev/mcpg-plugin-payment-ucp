@@ -1,6 +1,6 @@
 [package]
 name = "mcpg-plugin-payment-ucp"
-version = "0.2.4"
+version = "0.2.5"
 license = "BUSL-1.1"
 edition = "2024"
 description = "Universal Commerce Protocol (UCP) plugin for MCPG gateway"
@@ -10,7 +10,7 @@ crate-type = ["cdylib", "rlib"]
 
 [dependencies]
 mcpg-plugin-protocol = { git = "https://github.com/mcpg-dev/mcpg-plugin-protocol", tag = "v0.1.0-rc.18", version = "=0.1.0-rc.18" }
-mcpg-plugin-sdk = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.23", version = "=0.1.0-rc.23" }
+mcpg-plugin-sdk = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.25", version = "=0.1.0-rc.25" }
 anyhow = "1.0"
 # Kept for the dual-path async ToolGatePlugin impl (PaymentAware
 # bound).
